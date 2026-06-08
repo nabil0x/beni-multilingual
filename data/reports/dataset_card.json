@@ -1,0 +1,125 @@
+{
+  "pipeline_version": "beni-multilingual-v0.1",
+  "generated_at": "2026-06-08T21:41:37.175719+00:00",
+  "total_languages": 10,
+  "languages_processed": [
+    {
+      "lang": "bn",
+      "country": "BD",
+      "language_family": "Indo-Aryan",
+      "economic_region": "South Asia",
+      "n_total": 99164,
+      "n_economic": 99164,
+      "temporal_range": "2018-05 to unknown",
+      "duplicates_removed": 0
+    },
+    {
+      "lang": "hi",
+      "country": "IN",
+      "language_family": "Indo-Aryan",
+      "economic_region": "South Asia",
+      "n_total": 11463,
+      "n_economic": 11463,
+      "temporal_range": "unknown to unknown",
+      "duplicates_removed": 0
+    },
+    {
+      "lang": "tr",
+      "country": "TR",
+      "language_family": "Turkic",
+      "economic_region": "MENA",
+      "n_total": 97111,
+      "n_economic": 97111,
+      "temporal_range": "unknown to unknown",
+      "duplicates_removed": 0
+    },
+    {
+      "lang": "id",
+      "country": "ID",
+      "language_family": "Austronesian",
+      "economic_region": "SE Asia",
+      "n_total": 10683,
+      "n_economic": 10683,
+      "temporal_range": "2023-03 to 2023-04",
+      "duplicates_removed": 0
+    },
+    {
+      "lang": "pt",
+      "country": "BR",
+      "language_family": "Romance",
+      "economic_region": "LATAM",
+      "n_total": 84316,
+      "n_economic": 84316,
+      "temporal_range": "unknown to unknown",
+      "duplicates_removed": 0
+    },
+    {
+      "lang": "ar",
+      "country": "EG",
+      "language_family": "Semitic",
+      "economic_region": "MENA",
+      "n_total": 96355,
+      "n_economic": 96355,
+      "temporal_range": "unknown to unknown",
+      "duplicates_removed": 0
+    },
+    {
+      "lang": "vi",
+      "country": "VN",
+      "language_family": "Austroasiatic",
+      "economic_region": "SE Asia",
+      "n_total": 100000,
+      "n_economic": 100000,
+      "temporal_range": "unknown to unknown",
+      "duplicates_removed": 0
+    },
+    {
+      "lang": "tl",
+      "country": "PH",
+      "language_family": "Austronesian",
+      "economic_region": "SE Asia",
+      "n_total": 9235,
+      "n_economic": 9235,
+      "temporal_range": "unknown to unknown",
+      "duplicates_removed": 0
+    },
+    {
+      "lang": "sw",
+      "country": "KE",
+      "language_family": "Niger-Congo",
+      "economic_region": "Africa",
+      "n_total": 7223,
+      "n_economic": 7223,
+      "temporal_range": "unknown to unknown",
+      "duplicates_removed": 0
+    },
+    {
+      "lang": "ur",
+      "country": "PK",
+      "language_family": "Indo-Aryan",
+      "economic_region": "South Asia",
+      "n_total": 6847,
+      "n_economic": 6847,
+      "temporal_range": "unknown to unknown",
+      "duplicates_removed": 0
+    }
+  ],
+  "temporal_index": {
+    "n_rows": 74,
+    "n_languages": 2,
+    "date_range": "2018-05 to 2026-06",
+    "total_article_observations": 68994
+  },
+  "economic_keywords_per_language": {
+    "bn": 32,
+    "hi": 28,
+    "tr": 26,
+    "id": 26,
+    "pt": 26,
+    "ar": 25,
+    "vi": 26,
+    "tl": 26,
+    "sw": 26,
+    "ur": 27
+  }
+}

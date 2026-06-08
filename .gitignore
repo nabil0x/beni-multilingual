@@ -1,0 +1,36 @@
+# Dataset files (large)
+BENI_GLOBAL_10.zip
+data/processed/*.parquet
+data/processed/*.csv
+data/raw/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# LaTeX artifacts
+*.aux
+*.log
+*.out
+*.pdf
+!paper/figures/*.pdf
+!arxiv_repo/figures/*.pdf
+*.bbl
+*.blg
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# OpenCode
+.omo/
+
+# Temp
+.tmp/

@@ -1,0 +1,87 @@
+{
+  "total_articles": 522397,
+  "total_languages": 10,
+  "per_language": [
+    {
+      "language": "BN",
+      "country": "BD",
+      "articles": 99164,
+      "match_rate_pct": 100.0,
+      "avg_text_length": 2807,
+      "has_dates": true
+    },
+    {
+      "language": "HI",
+      "country": "IN",
+      "articles": 11463,
+      "match_rate_pct": 100.0,
+      "avg_text_length": 8048,
+      "has_dates": false
+    },
+    {
+      "language": "TR",
+      "country": "TR",
+      "articles": 97111,
+      "match_rate_pct": 100.0,
+      "avg_text_length": 4727,
+      "has_dates": false
+    },
+    {
+      "language": "ID",
+      "country": "ID",
+      "articles": 10683,
+      "match_rate_pct": 100.0,
+      "avg_text_length": 2922,
+      "has_dates": true
+    },
+    {
+      "language": "PT",
+      "country": "BR",
+      "articles": 84316,
+      "match_rate_pct": 100.0,
+      "avg_text_length": 9098,
+      "has_dates": false
+    },
+    {
+      "language": "AR",
+      "country": "EG",
+      "articles": 96355,
+      "match_rate_pct": 100.0,
+      "avg_text_length": 2083,
+      "has_dates": false
+    },
+    {
+      "language": "VI",
+      "country": "VN",
+      "articles": 100000,
+      "match_rate_pct": 100.0,
+      "avg_text_length": 4191,
+      "has_dates": false
+    },
+    {
+      "language": "TL",
+      "country": "PH",
+      "articles": 9235,
+      "match_rate_pct": 100.0,
+      "avg_text_length": 4626,
+      "has_dates": false
+    },
+    {
+      "language": "SW",
+      "country": "KE",
+      "articles": 7223,
+      "match_rate_pct": 100.0,
+      "avg_text_length": 2833,
+      "has_dates": false
+    },
+    {
+      "language": "UR",
+      "country": "PK",
+      "articles": 6847,
+      "match_rate_pct": 100.0,
+      "avg_text_length": 7752,
+      "has_dates": false
+    }
+  ],
+  "disk_usage_mb": 1603.6
+}
