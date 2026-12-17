@@ -29,16 +29,8 @@ A multilingual economic narrative corpus spanning 10 languages across 7 language
 
 ### Download
 
-The complete dataset is available as a single 1.4 GB zip:
-
-```bash
-# Direct download
-wget https://github.com/nabil0x/beni-multilingual/releases/download/v0.1/BENI_GLOBAL_10.zip
-
-# Or using HuggingFace Datasets (coming soon)
-# from datasets import load_dataset
-# dataset = load_dataset("nabil0x/beni-global-10")
-```
+A public download of the dataset is not up yet; it will be published under CC BY-NC-SA 4.0 and linked here.
+Meanwhile, the pipeline below rebuilds the corpus from its public sources.
 
 ## Pipeline
 
