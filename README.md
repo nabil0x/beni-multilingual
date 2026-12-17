@@ -1,5 +1,7 @@
 # BENI Global 10
 
+**Project page:** [research.glyphsmith.dev/beni-global-10](https://research.glyphsmith.dev/beni-global-10), part of [Glyphsmith](https://glyphsmith.dev/), the research and engineering practice of Ann Naser Nabil.
+
 A multilingual economic narrative corpus spanning 10 languages across 7 language families and 5 economic regions of the Global South.
 
 | Language | Code | Country | Articles | Keywords |
